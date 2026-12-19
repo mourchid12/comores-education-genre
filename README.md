@@ -19,5 +19,5 @@ Python (pandas, matplotlib) : filtrage, pivot, calcul de l'écart.
 Années manquantes ; le taux brut peut dépasser 100 %.
 
 ## Fichiers
-- `analyse.ipynb` : le notebook
+- `analyse_Données.ipynb` : le notebook
 - `education_com.csv` : les données
